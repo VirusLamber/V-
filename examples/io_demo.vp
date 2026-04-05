@@ -1,0 +1,40 @@
+use io;
+
+print("=== V+ IO Library Demo ===");
+print("");
+
+print("Enter your name:");
+str name = input();
+print("Hello,");
+print(name);
+print("");
+
+print("Enter your age:");
+str ageStr = input();
+print("You are");
+print(ageStr);
+print("years old");
+print("");
+
+print("Writing to file...");
+writeFile("test_output.txt", "Hello from V+!\nThis is a test file.\n");
+print("File written!");
+print("");
+
+print("Appending to file...");
+appendFile("test_output.txt", "Appended line!\n");
+print("Content appended!");
+print("");
+
+print("Reading file...");
+str content = readFile("test_output.txt");
+print("File content:");
+print(content);
+print("");
+
+print("Checking if file exists...");
+if (fileExists("test_output.txt")) {
+    print("File exists!");
+} else {
+    print("File does not exist!");
+}

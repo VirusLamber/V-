@@ -1,0 +1,11 @@
+use vui;
+
+vuiMessageBox("Hello", "Hello from V+ VUI!");
+
+int window = vuiWindow("V+ Simple App", 300, 200);
+
+int label = vuiLabel(window, "This is a simple V+ GUI application", 20, 30, 260, 30);
+int button = vuiButton(window, "Show Message", 80, 80, 140, 40);
+
+vuiShow(window);
+vuiRun();

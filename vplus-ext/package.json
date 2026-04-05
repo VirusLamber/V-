@@ -1,0 +1,93 @@
+{
+  "name": "vplus-language",
+  "displayName": "V+ Language",
+  "description": "Syntax highlighting, snippets, and IntelliSense for V+ programming language with time, io, vui, and args libraries",
+  "version": "2.0.0",
+  "publisher": "vplus-dev",
+  "author": {
+    "name": "V+ Team"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/vplus-language"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/vplus-language/issues"
+  },
+  "homepage": "https://github.com/yourusername/vplus-language#readme",
+  "keywords": [
+    "vplus",
+    "v+",
+    "language",
+    "syntax",
+    "highlighting"
+  ],
+  "engines": {
+    "vscode": "^1.50.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Themes"
+  ],
+  "icon": "icon.png",
+  "contributes": {
+    "languages": [
+      {
+        "id": "vplus",
+        "aliases": [
+          "V+",
+          "vplus"
+        ],
+        "extensions": [
+          ".vp"
+        ],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./icons/vplus-file.svg",
+          "dark": "./icons/vplus-file.svg"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "vplus",
+        "scopeName": "source.vplus",
+        "path": "./syntaxes/vplus.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "vplus",
+        "path": "./snippets/vplus.json"
+      },
+      {
+        "language": "vplus",
+        "path": "./snippets/stdlib.json"
+      },
+      {
+        "language": "vplus",
+        "path": "./snippets/time.json"
+      },
+      {
+        "language": "vplus",
+        "path": "./snippets/io.json"
+      },
+      {
+        "language": "vplus",
+        "path": "./snippets/args.json"
+      },
+      {
+        "language": "vplus",
+        "path": "./snippets/vui.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "vplus-icons",
+        "label": "V+ Icons",
+        "path": "./icons/vplus-icon-theme.json"
+      }
+    ]
+  }
+}

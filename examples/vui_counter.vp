@@ -1,0 +1,11 @@
+use vui;
+
+int window = vuiWindow("Counter App", 300, 200);
+
+int label = vuiLabel(window, "Counter: 0", 80, 40, 140, 30);
+int btnInc = vuiButton(window, "Increment", 50, 90, 90, 35);
+int btnDec = vuiButton(window, "Decrement", 160, 90, 90, 35);
+int btnReset = vuiButton(window, "Reset", 100, 140, 100, 35);
+
+vuiShow(window);
+vuiRun();

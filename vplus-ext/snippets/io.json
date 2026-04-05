@@ -1,0 +1,69 @@
+{
+  "Import io": {
+    "prefix": "use io",
+    "body": ["use io;"],
+    "description": "Import IO library"
+  },
+  "IO input": {
+    "prefix": "input",
+    "body": ["input(\"${1:prompt}\")"],
+    "description": "Read user input from console"
+  },
+  "IO input simple": {
+    "prefix": "inp",
+    "body": ["str ${1:name} = input(\"${2:Enter value}: \");"],
+    "description": "Read input and store in variable"
+  },
+  "IO readFile": {
+    "prefix": "readFile",
+    "body": ["readFile(\"${1:filename.txt}\")"],
+    "description": "Read entire file content"
+  },
+  "IO writeFile": {
+    "prefix": "writeFile",
+    "body": ["writeFile(\"${1:filename.txt}\", ${2:content});"],
+    "description": "Write content to file (overwrites)"
+  },
+  "IO appendFile": {
+    "prefix": "appendFile",
+    "body": ["appendFile(\"${1:filename.txt}\", ${2:content});"],
+    "description": "Append content to file"
+  },
+  "IO fileExists": {
+    "prefix": "fileExists",
+    "body": ["fileExists(\"${1:filename.txt}\")"],
+    "description": "Check if file exists"
+  },
+  "IO read and process": {
+    "prefix": "ioread",
+    "body": [
+      "if (fileExists(\"${1:data.txt}\")) {",
+      "\tstr content = readFile(\"${1:data.txt}\");",
+      "\t$0",
+      "} else {",
+      "\tprint(\"File not found!\");",
+      "}"
+    ],
+    "description": "Read file with existence check"
+  },
+  "IO write log": {
+    "prefix": "iolog",
+    "body": [
+      "str timestamp = year() + \"-\" + month() + \"-\" + day();",
+      "str logEntry = \"[\" + timestamp + \"] ${1:message}\\n\";",
+      "appendFile(\"${2:app.log}\", logEntry);"
+    ],
+    "description": "Write timestamped log entry"
+  },
+  "IO interactive input": {
+    "prefix": "ioinput",
+    "body": [
+      "use io;",
+      "",
+      "print(\"${1:Welcome!}\");",
+      "str ${2:name} = input(\"${3:Enter your name}: \");",
+      "print(\"Hello, \" + ${2:name} + \"!\");"
+    ],
+    "description": "Interactive input template"
+  }
+}

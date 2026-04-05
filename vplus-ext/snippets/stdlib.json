@@ -1,0 +1,256 @@
+{
+  "Math sqrt": {
+    "prefix": "math.sqrt",
+    "body": ["math.sqrt(${1:number})"],
+    "description": "Square root - math.sqrt(16) → 4"
+  },
+  "Math pow": {
+    "prefix": "math.pow",
+    "body": ["math.pow(${1:base}, ${2:exponent})"],
+    "description": "Power - math.pow(2, 3) → 8"
+  },
+  "Math abs": {
+    "prefix": "math.abs",
+    "body": ["math.abs(${1:number})"],
+    "description": "Absolute value - math.abs(-5) → 5"
+  },
+  "Math floor": {
+    "prefix": "math.floor",
+    "body": ["math.floor(${1:number})"],
+    "description": "Round down - math.floor(3.7) → 3"
+  },
+  "Math ceil": {
+    "prefix": "math.ceil",
+    "body": ["math.ceil(${1:number})"],
+    "description": "Round up - math.ceil(3.2) → 4"
+  },
+  "Math round": {
+    "prefix": "math.round",
+    "body": ["math.round(${1:number})"],
+    "description": "Round - math.round(3.5) → 4"
+  },
+  "Math random": {
+    "prefix": "math.random",
+    "body": ["math.random()"],
+    "description": "Random number 0-1"
+  },
+  "Math PI": {
+    "prefix": "math.PI",
+    "body": ["math.PI"],
+    "description": "Pi constant - 3.14159..."
+  },
+  "Math E": {
+    "prefix": "math.E",
+    "body": ["math.E"],
+    "description": "Euler's number - 2.71828..."
+  },
+  "String length": {
+    "prefix": "str.length",
+    "body": ["${1:string}.length()"],
+    "description": "String length"
+  },
+  "String toUpper": {
+    "prefix": "str.toUpper",
+    "body": ["strings.toUpper(${1:string})"],
+    "description": "Convert to uppercase"
+  },
+  "String toLower": {
+    "prefix": "str.toLower",
+    "body": ["strings.toLower(${1:string})"],
+    "description": "Convert to lowercase"
+  },
+  "String substring": {
+    "prefix": "str.substring",
+    "body": ["strings.substring(${1:string}, ${2:start}, ${3:end})"],
+    "description": "Get substring"
+  },
+  "String split": {
+    "prefix": "str.split",
+    "body": ["strings.split(${1:string}, ${2:delimiter})"],
+    "description": "Split string into array"
+  },
+  "String replace": {
+    "prefix": "str.replace",
+    "body": ["strings.replace(${1:string}, ${2:old}, ${3:new})"],
+    "description": "Replace text in string"
+  },
+  "String contains": {
+    "prefix": "str.contains",
+    "body": ["strings.contains(${1:string}, ${2:search})"],
+    "description": "Check if string contains text"
+  },
+  "String startsWith": {
+    "prefix": "str.startsWith",
+    "body": ["strings.startsWith(${1:string}, ${2:prefix})"],
+    "description": "Check if string starts with text"
+  },
+  "String endsWith": {
+    "prefix": "str.endsWith",
+    "body": ["strings.endsWith(${1:string}, ${2:suffix})"],
+    "description": "Check if string ends with text"
+  },
+  "String trim": {
+    "prefix": "str.trim",
+    "body": ["strings.trim(${1:string})"],
+    "description": "Remove whitespace from both ends"
+  },
+  "IO readFile": {
+    "prefix": "io.readFile",
+    "body": ["io.readFile(${1:\"filename.txt\"})"],
+    "description": "Read file content"
+  },
+  "IO writeFile": {
+    "prefix": "io.writeFile",
+    "body": ["io.writeFile(${1:\"filename.txt\"}, ${2:content})"],
+    "description": "Write content to file"
+  },
+  "IO appendFile": {
+    "prefix": "io.appendFile",
+    "body": ["io.appendFile(${1:\"filename.txt\"}, ${2:content})"],
+    "description": "Append content to file"
+  },
+  "IO fileExists": {
+    "prefix": "io.fileExists",
+    "body": ["io.fileExists(${1:\"filename.txt\"})"],
+    "description": "Check if file exists"
+  },
+  "IO deleteFile": {
+    "prefix": "io.deleteFile",
+    "body": ["io.deleteFile(${1:\"filename.txt\"})"],
+    "description": "Delete file"
+  },
+  "IO readLines": {
+    "prefix": "io.readLines",
+    "body": ["io.readLines(${1:\"filename.txt\"})"],
+    "description": "Read file as array of lines"
+  },
+  "Array push": {
+    "prefix": "arr.push",
+    "body": ["${1:array}.push(${2:value})"],
+    "description": "Add element to end of array"
+  },
+  "Array pop": {
+    "prefix": "arr.pop",
+    "body": ["${1:array}.pop()"],
+    "description": "Remove and return last element"
+  },
+  "Array length": {
+    "prefix": "arr.length",
+    "body": ["${1:array}.length()"],
+    "description": "Get array length"
+  },
+  "Array get": {
+    "prefix": "arr.get",
+    "body": ["${1:array}[${2:index}]"],
+    "description": "Get element at index"
+  },
+  "Array set": {
+    "prefix": "arr.set",
+    "body": ["${1:array}[${2:index}] = ${3:value}"],
+    "description": "Set element at index"
+  },
+  "Array forEach": {
+    "prefix": "arr.forEach",
+    "body": [
+      "for (int ${1:i} = 0; ${1:i} < ${2:array}.length(); ${1:i}++) {",
+      "\t${3:// code}",
+      "}"
+    ],
+    "description": "Iterate over array"
+  },
+  "Array map": {
+    "prefix": "arr.map",
+    "body": ["${1:array}.map((${2:item}) => ${3:item})"],
+    "description": "Transform array elements"
+  },
+  "Array filter": {
+    "prefix": "arr.filter",
+    "body": ["${1:array}.filter((${2:item}) => ${3:condition})"],
+    "description": "Filter array elements"
+  },
+  "Array find": {
+    "prefix": "arr.find",
+    "body": ["${1:array}.find((${2:item}) => ${3:condition})"],
+    "description": "Find first matching element"
+  },
+  "Array sort": {
+    "prefix": "arr.sort",
+    "body": ["${1:array}.sort()"],
+    "description": "Sort array"
+  },
+  "Array reverse": {
+    "prefix": "arr.reverse",
+    "body": ["${1:array}.reverse()"],
+    "description": "Reverse array"
+  },
+  "Array join": {
+    "prefix": "arr.join",
+    "body": ["${1:array}.join(${2:\", \"})"],
+    "description": "Join array elements into string"
+  },
+  "Array slice": {
+    "prefix": "arr.slice",
+    "body": ["${1:array}.slice(${2:start}, ${3:end})"],
+    "description": "Get subarray"
+  },
+  "Array concat": {
+    "prefix": "arr.concat",
+    "body": ["${1:array1}.concat(${2:array2})"],
+    "description": "Concatenate arrays"
+  },
+  "Array includes": {
+    "prefix": "arr.includes",
+    "body": ["${1:array}.includes(${2:value})"],
+    "description": "Check if array contains value"
+  },
+  "Array indexOf": {
+    "prefix": "arr.indexOf",
+    "body": ["${1:array}.indexOf(${2:value})"],
+    "description": "Find index of value"
+  },
+  "Console log": {
+    "prefix": "console.log",
+    "body": ["console.log(${1:message})"],
+    "description": "Log to console"
+  },
+  "Console error": {
+    "prefix": "console.error",
+    "body": ["console.error(${1:message})"],
+    "description": "Log error to console"
+  },
+  "Console warn": {
+    "prefix": "console.warn",
+    "body": ["console.warn(${1:message})"],
+    "description": "Log warning to console"
+  },
+  "Time now": {
+    "prefix": "time.now",
+    "body": ["time.now()"],
+    "description": "Get current timestamp"
+  },
+  "Time sleep": {
+    "prefix": "time.sleep",
+    "body": ["time.sleep(${1:milliseconds})"],
+    "description": "Sleep for milliseconds"
+  },
+  "JSON parse": {
+    "prefix": "json.parse",
+    "body": ["json.parse(${1:jsonString})"],
+    "description": "Parse JSON string"
+  },
+  "JSON stringify": {
+    "prefix": "json.stringify",
+    "body": ["json.stringify(${1:object})"],
+    "description": "Convert to JSON string"
+  },
+  "HTTP get": {
+    "prefix": "http.get",
+    "body": ["http.get(${1:\"url\"})"],
+    "description": "HTTP GET request"
+  },
+  "HTTP post": {
+    "prefix": "http.post",
+    "body": ["http.post(${1:\"url\"}, ${2:data})"],
+    "description": "HTTP POST request"
+  }
+}

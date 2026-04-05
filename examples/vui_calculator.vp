@@ -1,0 +1,32 @@
+use vui;
+
+int window = vuiWindow("V+ Calculator", 300, 400);
+
+int display = vuiInput(window, 20, 20, 260, 40);
+vuiSetText(display, "0");
+
+int btn7 = vuiButton(window, "7", 20, 80, 60, 50);
+int btn8 = vuiButton(window, "8", 90, 80, 60, 50);
+int btn9 = vuiButton(window, "9", 160, 80, 60, 50);
+int btnDiv = vuiButton(window, "/", 230, 80, 50, 50);
+
+int btn4 = vuiButton(window, "4", 20, 140, 60, 50);
+int btn5 = vuiButton(window, "5", 90, 140, 60, 50);
+int btn6 = vuiButton(window, "6", 160, 140, 60, 50);
+int btnMul = vuiButton(window, "*", 230, 140, 50, 50);
+
+int btn1 = vuiButton(window, "1", 20, 200, 60, 50);
+int btn2 = vuiButton(window, "2", 90, 200, 60, 50);
+int btn3 = vuiButton(window, "3", 160, 200, 60, 50);
+int btnSub = vuiButton(window, "-", 230, 200, 50, 50);
+
+int btn0 = vuiButton(window, "0", 20, 260, 60, 50);
+int btnDot = vuiButton(window, ".", 90, 260, 60, 50);
+int btnEq = vuiButton(window, "=", 160, 260, 60, 50);
+int btnAdd = vuiButton(window, "+", 230, 260, 50, 50);
+
+int btnClear = vuiButton(window, "C", 20, 320, 130, 50);
+int btnExit = vuiButton(window, "Exit", 160, 320, 120, 50);
+
+vuiShow(window);
+vuiRun();

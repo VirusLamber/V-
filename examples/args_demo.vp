@@ -1,0 +1,35 @@
+use args;
+
+print("=== V+ Args Library Demo ===");
+print("");
+
+print("Number of arguments:");
+print(argsCount());
+print("");
+
+if (argsCount() > 0) {
+    print("Arguments:");
+    for (int i = 0; i < argsCount(); i++) {
+        print("  [" + i + "] = " + argsGet(i));
+    }
+    print("");
+}
+
+if (argsHas("--help") || argsHas("-h")) {
+    print("Help requested!");
+    print("Usage: args_demo [options] [arguments]");
+    print("Options:");
+    print("  --help, -h     Show this help");
+    print("  --name=VALUE   Set name");
+    print("  --verbose, -v  Verbose mode");
+}
+
+if (argsHas("--verbose") || argsHas("-v")) {
+    print("Verbose mode enabled!");
+}
+
+str name = argsGetValue("--name");
+if (name != "") {
+    print("Name from --name flag:");
+    print(name);
+}

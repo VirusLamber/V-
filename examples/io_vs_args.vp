@@ -1,0 +1,24 @@
+use io;
+use args;
+
+print("=== IO vs Args Demo ===");
+print("");
+
+print("Command-line arguments (passed at startup):");
+print("Argument count: " + argsCount());
+
+if (argsCount() > 0) {
+    print("First argument: " + argsGet(0));
+}
+
+if (argsHas("--verbose")) {
+    print("Verbose mode is ON");
+}
+
+print("");
+print("Interactive input (during execution):");
+str name = input("Enter your name: ");
+print("Hello, " + name + "!");
+
+str color = input("Favorite color: ");
+print("Nice! " + color + " is a great color.");

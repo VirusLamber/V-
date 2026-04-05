@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect x="4" y="2" width="24" height="28" rx="2" fill="#4A90E2"/>
+  
+  <!-- V+ Text -->
+  <text x="16" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">V+</text>
+  
+  <!-- Border -->
+  <rect x="4" y="2" width="24" height="28" rx="2" fill="none" stroke="#2E5C8A" stroke-width="1"/>
+</svg>

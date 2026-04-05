@@ -1,0 +1,519 @@
+use time;
+// ========================================
+// ЧАСТЬ 1: ВСПОМОГАТЕЛЬНЫЕ ФУНКЦИИ
+// ========================================
+
+// Для замера времени
+func void printTime(int start, int end, str testName) {
+    int elapsed = end - start;
+    print("----------------------------------------");
+    print(testName);
+    print("Время:");
+    print(elapsed);
+    print("ms");
+    
+    if (elapsed < 10) {
+        print("⚡ СВЕРХБЫСТРО!");
+    }
+    if (elapsed >= 10 && elapsed < 100) {
+        print("🚀 ОЧЕНЬ БЫСТРО!");
+    }
+    if (elapsed >= 100 && elapsed < 1000) {
+        print("👍 НОРМАЛЬНО");
+    }
+    if (elapsed >= 1000 && elapsed < 5000) {
+        print("🐢 МЕДЛЕННО");
+    }
+    if (elapsed >= 5000) {
+        print("⚠️  ОЧЕНЬ МЕДЛЕННО");
+    }
+    print("");
+}
+
+// ========================================
+// ЧАСТЬ 2: ТЕСТ 1 - РЕКУРСИВНЫЙ ФИБОНАЧЧИ
+// ========================================
+
+func int fibRecursive(int n) {
+    if (n <= 1) {
+        give n;
+    }
+    give fibRecursive(n - 1) + fibRecursive(n - 2);
+}
+
+func void testRecursiveFibonacci() {
+    print("========================================");
+    print("ТЕСТ 1: РЕКУРСИВНЫЙ ФИБОНАЧЧИ");
+    print("========================================");
+    
+    print("fib(10):");
+    int start1 = timeMs();
+    int r1 = fibRecursive(10);
+    int end1 = timeMs();
+    print(" =");
+    print(r1);
+    print("Время:");
+    print(end1 - start1);
+    print("ms");
+    
+    print("fib(15):");
+    int start2 = timeMs();
+    int r2 = fibRecursive(15);
+    int end2 = timeMs();
+    print(" =");
+    print(r2);
+    print("Время:");
+    print(end2 - start2);
+    print("ms");
+    
+    print("fib(20):");
+    int start3 = timeMs();
+    int r3 = fibRecursive(20);
+    int end3 = timeMs();
+    print(" =");
+    print(r3);
+    print("Время:");
+    print(end3 - start3);
+    print("ms");
+    
+    print("fib(25):");
+    int start4 = timeMs();
+    int r4 = fibRecursive(25);
+    int end4 = timeMs();
+    print(" =");
+    print(r4);
+    print("Время:");
+    print(end4 - start4);
+    print("ms");
+    
+    print("fib(30):");
+    int start5 = timeMs();
+    int r5 = fibRecursive(30);
+    int end5 = timeMs();
+    print(" =");
+    print(r5);
+    print("Время:");
+    print(end5 - start5);
+    print("ms");
+    
+    print("");
+}
+
+// ========================================
+// ЧАСТЬ 3: ТЕСТ 2 - ПРОСТЫЕ ЧИСЛА
+// ========================================
+
+func int isPrime(int n) {
+    if (n < 2) {
+        give 0;
+    }
+    for (int i = 2; i * i <= n; i++) {
+        if (n % i == 0) {
+            give 0;
+        }
+    }
+    give 1;
+}
+
+func void testPrimeNumbers() {
+    print("========================================");
+    print("ТЕСТ 2: ПРОСТЫЕ ЧИСЛА");
+    print("========================================");
+    
+    print("Проверка чисел от 1 до 10000:");
+    int start1 = timeMs();
+    int count1 = 0;
+    for (int i = 1; i <= 10000; i++) {
+        if (isPrime(i) == 1) {
+            count1 = count1 + 1;
+        }
+    }
+    int end1 = timeMs();
+    print("Найдено:");
+    print(count1);
+    print("Время:");
+    print(end1 - start1);
+    print("ms");
+    
+    print("Проверка чисел от 1 до 50000:");
+    int start2 = timeMs();
+    int count2 = 0;
+    for (int i = 1; i <= 50000; i++) {
+        if (isPrime(i) == 1) {
+            count2 = count2 + 1;
+        }
+    }
+    int end2 = timeMs();
+    print("Найдено:");
+    print(count2);
+    print("Время:");
+    print(end2 - start2);
+    print("ms");
+    
+    print("");
+}
+
+// ========================================
+// ЧАСТЬ 4: ТЕСТ 3 - УМНОЖЕНИЕ МАТРИЦ
+// ========================================
+
+func void testMatrixMultiply() {
+    print("========================================");
+    print("ТЕСТ 3: УМНОЖЕНИЕ МАТРИЦ");
+    print("========================================");
+    
+    print("Матрица 50x50:");
+    int start1 = timeMs();
+    int sum1 = 0;
+    for (int i = 0; i < 50; i++) {
+        for (int j = 0; j < 50; j++) {
+            for (int k = 0; k < 50; k++) {
+                sum1 = sum1 + (i * j * k);
+            }
+        }
+    }
+    int end1 = timeMs();
+    print("Контрольная сумма:");
+    print(sum1);
+    print("Время:");
+    print(end1 - start1);
+    print("ms");
+    
+    print("Матрица 100x100:");
+    int start2 = timeMs();
+    int sum2 = 0;
+    for (int i = 0; i < 100; i++) {
+        for (int j = 0; j < 100; j++) {
+            for (int k = 0; k < 100; k++) {
+                sum2 = sum2 + (i * j * k);
+            }
+        }
+    }
+    int end2 = timeMs();
+    print("Контрольная сумма:");
+    print(sum2);
+    print("Время:");
+    print(end2 - start2);
+    print("ms");
+    
+    print("");
+}
+
+// ========================================
+// ЧАСТЬ 5: ТЕСТ 4 - СОРТИРОВКА
+// ========================================
+
+func void testSorting() {
+    print("========================================");
+    print("ТЕСТ 4: СОРТИРОВКА");
+    print("========================================");
+    
+    print("Сортировка 500 элементов (имитация):");
+    int start1 = timeMs();
+    int ops1 = 0;
+    for (int i = 0; i < 500; i++) {
+        for (int j = 0; j < 500 - i - 1; j++) {
+            ops1 = ops1 + 1;
+        }
+    }
+    int end1 = timeMs();
+    print("Операций сравнения:");
+    print(ops1);
+    print("Время:");
+    print(end1 - start1);
+    print("ms");
+    
+    print("Сортировка 1000 элементов (имитация):");
+    int start2 = timeMs();
+    int ops2 = 0;
+    for (int i = 0; i < 1000; i++) {
+        for (int j = 0; j < 1000 - i - 1; j++) {
+            ops2 = ops2 + 1;
+        }
+    }
+    int end2 = timeMs();
+    print("Операций сравнения:");
+    print(ops2);
+    print("Время:");
+    print(end2 - start2);
+    print("ms");
+    
+    print("");
+}
+
+// ========================================
+// ЧАСТЬ 6: ТЕСТ 5 - ХЕШИРОВАНИЕ
+// ========================================
+
+func int rotateRight(int x, int n) {
+    give (x >> n) | (x << (32 - n));
+}
+
+func void testHashing() {
+    print("========================================");
+    print("ТЕСТ 5: ХЕШИРОВАНИЕ");
+    print("========================================");
+    
+    print("10000 хешей:");
+    int start1 = timeMs();
+    int total1 = 0;
+    for (int i = 0; i < 10000; i++) {
+        int a = 1779033703;
+        int b = 3144134277;
+        
+        for (int j = 0; j < 8; j++) {
+            int s1 = rotateRight(a, 6) ^ rotateRight(a, 11) ^ rotateRight(a, 25);
+            int temp = a + b + s1 + i;
+            a = b;
+            b = temp;
+        }
+        total1 = total1 + a + b;
+    }
+    int end1 = timeMs();
+    print("Контрольная сумма:");
+    print(total1);
+    print("Время:");
+    print(end1 - start1);
+    print("ms");
+    
+    print("100000 хешей:");
+    int start2 = timeMs();
+    int total2 = 0;
+    for (int i = 0; i < 100000; i++) {
+        int a = 1779033703;
+        int b = 3144134277;
+        
+        for (int j = 0; j < 8; j++) {
+            int s1 = rotateRight(a, 6) ^ rotateRight(a, 11) ^ rotateRight(a, 25);
+            int temp = a + b + s1 + i;
+            a = b;
+            b = temp;
+        }
+        total2 = total2 + a + b;
+    }
+    int end2 = timeMs();
+    print("Контрольная сумма:");
+    print(total2);
+    print("Время:");
+    print(end2 - start2);
+    print("ms");
+    
+    print("");
+}
+
+// ========================================
+// ЧАСТЬ 7: ТЕСТ 6 - ВЫЧИСЛЕНИЕ ПИ
+// ========================================
+
+func void testPi() {
+    print("========================================");
+    print("ТЕСТ 6: ВЫЧИСЛЕНИЕ ПИ");
+    print("========================================");
+    
+    print("Пи с 1 млн итераций:");
+    int start1 = timeMs();
+    float pi1 = 0.0;
+    for (int i = 0; i < 1000000; i++) {
+        float term = 1.0 / (2.0 * i + 1.0);
+        if (i % 2 == 0) {
+            pi1 = pi1 + term;
+        } else {
+            pi1 = pi1 - term;
+        }
+    }
+    pi1 = pi1 * 4.0;
+    int end1 = timeMs();
+    print("π ≈");
+    print(pi1);
+    print("Время:");
+    print(end1 - start1);
+    print("ms");
+    
+    print("Пи с 5 млн итераций:");
+    int start2 = timeMs();
+    float pi2 = 0.0;
+    for (int i = 0; i < 5000000; i++) {
+        float term = 1.0 / (2.0 * i + 1.0);
+        if (i % 2 == 0) {
+            pi2 = pi2 + term;
+        } else {
+            pi2 = pi2 - term;
+        }
+    }
+    pi2 = pi2 * 4.0;
+    int end2 = timeMs();
+    print("π ≈");
+    print(pi2);
+    print("Время:");
+    print(end2 - start2);
+    print("ms");
+    
+    print("");
+}
+
+// ========================================
+// ЧАСТЬ 8: ТЕСТ 7 - ИТЕРАТИВНЫЙ ФИБОНАЧЧИ
+// ========================================
+
+func int fibIterative(int n) {
+    if (n <= 1) {
+        give n;
+    }
+    int a = 0;
+    int b = 1;
+    for (int i = 2; i <= n; i++) {
+        int temp = a + b;
+        a = b;
+        b = temp;
+    }
+    give b;
+}
+
+func void testIterativeFib() {
+    print("========================================");
+    print("ТЕСТ 7: ИТЕРАТИВНЫЙ ФИБОНАЧЧИ");
+    print("========================================");
+    
+    print("fib(10000):");
+    int start1 = timeMs();
+    int r1 = fibIterative(10000);
+    int end1 = timeMs();
+    print(" =");
+    print(r1);
+    print("Время:");
+    print(end1 - start1);
+    print("ms");
+    
+    print("fib(20000):");
+    int start2 = timeMs();
+    int r2 = fibIterative(20000);
+    int end2 = timeMs();
+    print(" =");
+    print(r2);
+    print("Время:");
+    print(end2 - start2);
+    print("ms");
+    
+    print("");
+}
+
+// ========================================
+// ЧАСТЬ 9: ТЕСТ 8 - МАТЕМАТИЧЕСКИЕ ОПЕРАЦИИ
+// ========================================
+
+func void testMathOps() {
+    print("========================================");
+    print("ТЕСТ 8: МАТЕМАТИЧЕСКИЕ ОПЕРАЦИИ");
+    print("========================================");
+    
+    print("10 млн умножений:");
+    int start1 = timeMs();
+    int prod1 = 1;
+    for (int i = 1; i <= 10000000; i++) {
+        prod1 = prod1 * 2;
+        if (prod1 > 1000000) {
+            prod1 = prod1 / 1000000;
+        }
+    }
+    int end1 = timeMs();
+    print("Результат:");
+    print(prod1);
+    print("Время:");
+    print(end1 - start1);
+    print("ms");
+    
+    print("10 млн делений:");
+    int start2 = timeMs();
+    int div2 = 1000000;
+    for (int i = 1; i <= 10000000; i++) {
+        div2 = div2 / 2;
+        if (div2 < 1) {
+            div2 = 1000000;
+        }
+    }
+    int end2 = timeMs();
+    print("Результат:");
+    print(div2);
+    print("Время:");
+    print(end2 - start2);
+    print("ms");
+    
+    print("");
+}
+
+// ========================================
+// ЧАСТЬ 10: ЗАПУСК ВСЕХ ТЕСТОВ
+// ========================================
+
+func void runAllTests() {
+    print("========================================");
+    print("    V+ ULTIMATE MEGA BENCHMARK");
+    print("========================================");
+    
+    print("Дата:");
+    print(year());
+    print("-");
+    print(month());
+    print("-");
+    print(day());
+    
+    print("Время:");
+    print(hour());
+    print(":");
+    print(minute());
+    print(":");
+    print(second());
+    
+    print("Компиляция: -O3 -march=native -mtune=native -ffast-math -flto");
+    print("");
+    
+    int totalStart = timeMs();
+    
+    testRecursiveFibonacci();
+    testPrimeNumbers();
+    testMatrixMultiply();
+    testSorting();
+    testHashing();
+    testPi();
+    testIterativeFib();
+    testMathOps();
+    
+    int totalEnd = timeMs();
+    int totalElapsed = totalEnd - totalStart;
+    
+    print("========================================");
+    print("    ВСЕ ТЕСТЫ ЗАВЕРШЕНЫ");
+    print("========================================");
+    print("Общее время тестирования:");
+    print(totalElapsed);
+    print("ms");
+    
+    if (totalElapsed < 1000) {
+        print("⚡ V+ СВЕРХБЫСТРЫЙ! (< 1 секунды)");
+    }
+    if (totalElapsed >= 1000 && totalElapsed < 5000) {
+        print("🚀 V+ ОЧЕНЬ БЫСТРЫЙ! (< 5 секунд)");
+    }
+    if (totalElapsed >= 5000 && totalElapsed < 30000) {
+        print("👍 V+ ХОРОШАЯ ПРОИЗВОДИТЕЛЬНОСТЬ (< 30 секунд)");
+    }
+    if (totalElapsed >= 30000) {
+        print("⚠️  V+ ТРЕБУЕТ ОПТИМИЗАЦИИ (> 30 секунд)");
+    }
+}
+
+// ========================================
+// ЗАПУСК
+// ========================================
+
+print("========================================");
+print("ЗАПУСК V+ ULTIMATE MEGA BENCHMARK");
+print("========================================");
+print("");
+
+runAllTests();
+
+print("");
+print("========================================");
+print("ТЕСТИРОВАНИЕ ЗАВЕРШЕНО");
+print("========================================");

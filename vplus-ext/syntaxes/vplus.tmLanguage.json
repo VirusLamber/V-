@@ -1,0 +1,99 @@
+{
+  "name": "V+",
+  "scopeName": "source.vplus",
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#numbers"
+    }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.double-slash.vplus",
+          "match": "//.*$"
+        },
+        {
+          "name": "comment.block.vplus",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.vplus",
+          "match": "\\b(if|else|while|for|do|give|stop|next|match|when|other|try|capture|always|error)\\b"
+        },
+        {
+          "name": "storage.type.vplus",
+          "match": "\\b(int|float|str|bool|void|any)\\b"
+        },
+        {
+          "name": "keyword.other.vplus",
+          "match": "\\b(func|blueprint|record|contract|choice|create|self|parent|use|part|share|space|parallel|wait)\\b"
+        },
+        {
+          "name": "constant.language.vplus",
+          "match": "\\b(yes|no|nothing)\\b"
+        },
+        {
+          "name": "storage.modifier.vplus",
+          "match": "\\b(fixed|mutable|var|shared|dynamic|replace|idea|I|II|III)\\b"
+        },
+        {
+          "name": "support.class.vplus",
+          "match": "\\b(math|strings|io|console|time|json|http|collections)\\b"
+        },
+        {
+          "name": "support.function.vplus",
+          "match": "\\b(sqrt|pow|abs|floor|ceil|round|random|toUpper|toLower|substring|split|replace|contains|startsWith|endsWith|trim|readFile|writeFile|appendFile|fileExists|deleteFile|readLines|push|pop|length|map|filter|find|sort|reverse|join|slice|concat|includes|indexOf|log|error|warn|now|sleep|parse|stringify|get|post)\\b"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.vplus",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            {
+              "name": "constant.character.escape.vplus",
+              "match": "\\\\."
+            }
+          ]
+        },
+        {
+          "name": "string.quoted.single.vplus",
+          "begin": "'",
+          "end": "'",
+          "patterns": [
+            {
+              "name": "constant.character.escape.vplus",
+              "match": "\\\\."
+            }
+          ]
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.vplus",
+          "match": "\\b[0-9]+\\.?[0-9]*\\b"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,101 @@
+use time;
+
+func void testTime() {
+    print("========================================");
+    print("  V+ TIME LIBRARY DEMO");
+    print("========================================");
+    print("");
+    
+    print("=== CURRENT TIME ===");
+    int timestamp = time();
+    print("Unix timestamp (seconds):");
+    print(timestamp);
+    
+    int ms = timeMs();
+    print("Milliseconds since epoch:");
+    print(ms);
+    
+    int us = timeUs();
+    print("Microseconds since epoch:");
+    print(us);
+    print("");
+    
+    print("=== DATE & TIME ===");
+    int y = year();
+    print("Year:");
+    print(y);
+    
+    int m = month();
+    print("Month:");
+    print(m);
+    
+    int d = day();
+    print("Day:");
+    print(d);
+    
+    int h = hour();
+    print("Hour:");
+    print(h);
+    
+    int min = minute();
+    print("Minute:");
+    print(min);
+    
+    int sec = second();
+    print("Second:");
+    print(sec);
+    
+    int wd = weekday();
+    print("Weekday (0=Sunday):");
+    print(wd);
+    
+    int yd = yearday();
+    print("Day of year:");
+    print(yd);
+    print("");
+    
+    print("=== SLEEP TEST ===");
+    print("Sleeping for 1 second...");
+    sleep(1000);
+    print("Done!");
+    print("");
+    
+    print("=== BENCHMARK ===");
+    int start = timeMs();
+    
+    int sum = 0;
+    for (int i = 0; i < 1000000; i++) {
+        sum += i;
+    }
+    
+    int end = timeMs();
+    int elapsed = end - start;
+    
+    print("Loop completed in (ms):");
+    print(elapsed);
+    print("Result:");
+    print(sum);
+    print("");
+    
+    print("========================================");
+    print("  TIME LIBRARY FUNCTIONS");
+    print("========================================");
+    print("time()      - Unix timestamp (seconds)");
+    print("timeMs()    - Milliseconds since epoch");
+    print("timeUs()    - Microseconds since epoch");
+    print("clock()     - High resolution clock");
+    print("sleep(ms)   - Sleep milliseconds");
+    print("sleepUs(us) - Sleep microseconds");
+    print("year()      - Current year");
+    print("month()     - Current month (1-12)");
+    print("day()       - Current day (1-31)");
+    print("hour()      - Current hour (0-23)");
+    print("minute()    - Current minute (0-59)");
+    print("second()    - Current second (0-59)");
+    print("weekday()   - Day of week (0=Sunday)");
+    print("yearday()   - Day of year (0-365)");
+    print("========================================");
+}
+
+int x = 0;
+testTime();

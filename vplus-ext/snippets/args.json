@@ -1,0 +1,60 @@
+{
+  "Import args": {
+    "prefix": "use args",
+    "body": ["use args;"],
+    "description": "Import command-line arguments library"
+  },
+  "Args count": {
+    "prefix": "argsCount",
+    "body": ["argsCount()"],
+    "description": "Get number of command-line arguments"
+  },
+  "Args get": {
+    "prefix": "argsGet",
+    "body": ["argsGet(${1:index})"],
+    "description": "Get argument at index"
+  },
+  "Args has": {
+    "prefix": "argsHas",
+    "body": ["argsHas(\"${1:--flag}\")"],
+    "description": "Check if flag exists"
+  },
+  "Args getValue": {
+    "prefix": "argsGetValue",
+    "body": ["argsGetValue(\"${1:--option}\")"],
+    "description": "Get value for option (e.g., --name=John)"
+  },
+  "Args parse": {
+    "prefix": "argsparse",
+    "body": [
+      "use args;",
+      "",
+      "if (argsCount() < ${1:2}) {",
+      "\tprint(\"Usage: program ${2:arg1} ${3:arg2}\");",
+      "\tgive 1;",
+      "}",
+      "",
+      "str ${4:arg1} = argsGet(1);",
+      "str ${5:arg2} = argsGet(2);",
+      "$0"
+    ],
+    "description": "Command-line argument parsing template"
+  },
+  "Args flags": {
+    "prefix": "argsflags",
+    "body": [
+      "use args;",
+      "",
+      "if (argsHas(\"--help\") || argsHas(\"-h\")) {",
+      "\tprint(\"${1:Usage information}\");",
+      "\tgive 0;",
+      "}",
+      "",
+      "if (argsHas(\"--verbose\") || argsHas(\"-v\")) {",
+      "\tbool verbose = yes;",
+      "\t$0",
+      "}"
+    ],
+    "description": "Command-line flags template"
+  }
+}

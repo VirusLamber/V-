@@ -1,0 +1,106 @@
+{
+  "Import vui": {
+    "prefix": "use vui",
+    "body": ["use vui;"],
+    "description": "Import VUI (GUI) library"
+  },
+  "VUI window": {
+    "prefix": "vuiWindow",
+    "body": ["int ${1:window} = vuiWindow(\"${2:My App}\", ${3:400}, ${4:300});"],
+    "description": "Create a window"
+  },
+  "VUI button": {
+    "prefix": "vuiButton",
+    "body": ["int ${1:btn} = vuiButton(${2:window}, \"${3:Click Me}\", ${4:50}, ${5:50}, ${6:100}, ${7:30});"],
+    "description": "Create a button"
+  },
+  "VUI label": {
+    "prefix": "vuiLabel",
+    "body": ["int ${1:label} = vuiLabel(${2:window}, \"${3:Text}\", ${4:20}, ${5:20}, ${6:200}, ${7:25});"],
+    "description": "Create a label"
+  },
+  "VUI input": {
+    "prefix": "vuiInput",
+    "body": ["int ${1:input} = vuiInput(${2:window}, ${3:20}, ${4:50}, ${5:200}, ${6:25});"],
+    "description": "Create an input field"
+  },
+  "VUI show": {
+    "prefix": "vuiShow",
+    "body": ["vuiShow(${1:window});"],
+    "description": "Show window"
+  },
+  "VUI run": {
+    "prefix": "vuiRun",
+    "body": ["vuiRun();"],
+    "description": "Start event loop"
+  },
+  "VUI setText": {
+    "prefix": "vuiSetText",
+    "body": ["vuiSetText(${1:widget}, \"${2:text}\");"],
+    "description": "Set widget text"
+  },
+  "VUI getText": {
+    "prefix": "vuiGetText",
+    "body": ["vuiGetText(${1:widget})"],
+    "description": "Get widget text"
+  },
+  "VUI messageBox": {
+    "prefix": "vuiMessageBox",
+    "body": ["vuiMessageBox(\"${1:Title}\", \"${2:Message}\");"],
+    "description": "Show message box"
+  },
+  "VUI simple app": {
+    "prefix": "vuiapp",
+    "body": [
+      "use vui;",
+      "",
+      "int window = vuiWindow(\"${1:My App}\", ${2:400}, ${3:300});",
+      "",
+      "int label = vuiLabel(window, \"${4:Welcome!}\", 20, 20, 360, 30);",
+      "int button = vuiButton(window, \"${5:Click Me}\", 150, 100, 100, 35);",
+      "",
+      "vuiShow(window);",
+      "vuiRun();"
+    ],
+    "description": "Simple VUI application template"
+  },
+  "VUI form": {
+    "prefix": "vuiform",
+    "body": [
+      "use vui;",
+      "",
+      "int window = vuiWindow(\"${1:Form}\", 350, 250);",
+      "",
+      "int label1 = vuiLabel(window, \"${2:Name}:\", 20, 30, 100, 25);",
+      "int input1 = vuiInput(window, 130, 30, 200, 25);",
+      "",
+      "int label2 = vuiLabel(window, \"${3:Email}:\", 20, 70, 100, 25);",
+      "int input2 = vuiInput(window, 130, 70, 200, 25);",
+      "",
+      "int btnSubmit = vuiButton(window, \"Submit\", 130, 120, 100, 35);",
+      "",
+      "vuiShow(window);",
+      "vuiRun();"
+    ],
+    "description": "VUI form template"
+  },
+  "VUI calculator": {
+    "prefix": "vuicalc",
+    "body": [
+      "use vui;",
+      "",
+      "int window = vuiWindow(\"Calculator\", 300, 400);",
+      "",
+      "int display = vuiInput(window, 20, 20, 260, 40);",
+      "vuiSetText(display, \"0\");",
+      "",
+      "int btn7 = vuiButton(window, \"7\", 20, 80, 60, 50);",
+      "int btn8 = vuiButton(window, \"8\", 90, 80, 60, 50);",
+      "int btn9 = vuiButton(window, \"9\", 160, 80, 60, 50);",
+      "",
+      "vuiShow(window);",
+      "vuiRun();"
+    ],
+    "description": "VUI calculator template"
+  }
+}

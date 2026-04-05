@@ -1,0 +1,11 @@
+{
+  "iconDefinitions": {
+    "vplus-file": {
+      "iconPath": "./vplus-file.svg"
+    }
+  },
+  "fileExtensions": {
+    "vp": "vplus-file"
+  },
+  "file": "vplus-file"
+}

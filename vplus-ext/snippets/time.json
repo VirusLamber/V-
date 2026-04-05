@@ -1,0 +1,87 @@
+{
+  "Import time": {
+    "prefix": "use time",
+    "body": ["use time;"],
+    "description": "Import time library"
+  },
+  "Time timestamp": {
+    "prefix": "time",
+    "body": ["time()"],
+    "description": "Get current Unix timestamp (seconds)"
+  },
+  "Time milliseconds": {
+    "prefix": "timeMs",
+    "body": ["timeMs()"],
+    "description": "Get current timestamp in milliseconds"
+  },
+  "Time microseconds": {
+    "prefix": "timeUs",
+    "body": ["timeUs()"],
+    "description": "Get current timestamp in microseconds"
+  },
+  "Time clock": {
+    "prefix": "clock",
+    "body": ["clock()"],
+    "description": "High resolution clock"
+  },
+  "Time sleep": {
+    "prefix": "sleep",
+    "body": ["sleep(${1:1000});"],
+    "description": "Sleep for milliseconds"
+  },
+  "Time sleepUs": {
+    "prefix": "sleepUs",
+    "body": ["sleepUs(${1:1000});"],
+    "description": "Sleep for microseconds"
+  },
+  "Time year": {
+    "prefix": "year",
+    "body": ["year()"],
+    "description": "Get current year"
+  },
+  "Time month": {
+    "prefix": "month",
+    "body": ["month()"],
+    "description": "Get current month (1-12)"
+  },
+  "Time day": {
+    "prefix": "day",
+    "body": ["day()"],
+    "description": "Get current day (1-31)"
+  },
+  "Time hour": {
+    "prefix": "hour",
+    "body": ["hour()"],
+    "description": "Get current hour (0-23)"
+  },
+  "Time minute": {
+    "prefix": "minute",
+    "body": ["minute()"],
+    "description": "Get current minute (0-59)"
+  },
+  "Time second": {
+    "prefix": "second",
+    "body": ["second()"],
+    "description": "Get current second (0-59)"
+  },
+  "Time weekday": {
+    "prefix": "weekday",
+    "body": ["weekday()"],
+    "description": "Get day of week (0=Sunday)"
+  },
+  "Time yearday": {
+    "prefix": "yearday",
+    "body": ["yearday()"],
+    "description": "Get day of year (0-365)"
+  },
+  "Time benchmark": {
+    "prefix": "benchmark",
+    "body": [
+      "int start = timeMs();",
+      "$0",
+      "int end = timeMs();",
+      "print(\"Elapsed: \" + (end - start) + \"ms\");"
+    ],
+    "description": "Benchmark code execution time"
+  }
+}

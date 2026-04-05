@@ -1,0 +1,8 @@
+use io;
+
+print("What is your name?");
+str name = input();
+
+print("Hello,");
+print(name);
+print("!");

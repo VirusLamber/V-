@@ -1,0 +1,10 @@
+print("This program does NOT use VUI");
+print("It compiles without GUI libraries");
+print("Smaller executable size!");
+
+int x = 10;
+int y = 20;
+int sum = x + y;
+
+print("Sum:");
+print(sum);

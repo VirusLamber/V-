@@ -1,0 +1,148 @@
+{
+  "Print": {
+    "prefix": "print",
+    "body": ["print($1);"],
+    "description": "Print statement"
+  },
+  "Variable": {
+    "prefix": "var",
+    "body": ["${1|int,float,str,bool,any|} ${2:name} = ${3:value};"],
+    "description": "Variable declaration"
+  },
+  "Integer": {
+    "prefix": "int",
+    "body": ["int ${1:name} = ${2:0};"],
+    "description": "Integer variable"
+  },
+  "Float": {
+    "prefix": "float",
+    "body": ["float ${1:name} = ${2:0.0};"],
+    "description": "Float variable"
+  },
+  "String": {
+    "prefix": "str",
+    "body": ["str ${1:name} = \"${2:text}\";"],
+    "description": "String variable"
+  },
+  "Boolean": {
+    "prefix": "bool",
+    "body": ["bool ${1:name} = ${2|yes,no|};"],
+    "description": "Boolean variable"
+  },
+  "If": {
+    "prefix": "if",
+    "body": [
+      "if (${1:condition}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "If statement"
+  },
+  "If Else": {
+    "prefix": "ifelse",
+    "body": [
+      "if (${1:condition}) {",
+      "\t${2}",
+      "} else {",
+      "\t${3}",
+      "}"
+    ],
+    "description": "If-else statement"
+  },
+  "While": {
+    "prefix": "while",
+    "body": [
+      "while (${1:condition}) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "While loop"
+  },
+  "For": {
+    "prefix": "for",
+    "body": [
+      "for (int ${1:i} = ${2:0}; ${1:i} < ${3:10}; ${1:i}++) {",
+      "\t$0",
+      "}"
+    ],
+    "description": "For loop"
+  },
+  "Function": {
+    "prefix": "func",
+    "body": [
+      "func ${1|int,float,str,bool,void|} ${2:name}(${3:params}) {",
+      "\t$0",
+      "\tgive ${4:result};",
+      "}"
+    ],
+    "description": "Function"
+  },
+  "Main Function": {
+    "prefix": "main",
+    "body": [
+      "func int main() {",
+      "\t$0",
+      "\tgive 0;",
+      "}"
+    ],
+    "description": "Main function"
+  },
+  "Class": {
+    "prefix": "blueprint",
+    "body": [
+      "blueprint ${1:ClassName} {",
+      "\tI:",
+      "\t\t$0",
+      "}"
+    ],
+    "description": "Class definition"
+  },
+  "Struct": {
+    "prefix": "record",
+    "body": [
+      "record ${1:Name} {",
+      "\t${2|int,float,str,bool|} ${3:field};",
+      "\t$0",
+      "}"
+    ],
+    "description": "Struct definition"
+  },
+  "Match": {
+    "prefix": "match",
+    "body": [
+      "match (${1:value}) {",
+      "\twhen ${2:case1}:",
+      "\t\t${3}",
+      "\t\tstop;",
+      "\tother:",
+      "\t\t${4}",
+      "}"
+    ],
+    "description": "Match statement"
+  },
+  "Try Catch": {
+    "prefix": "try",
+    "body": [
+      "try {",
+      "\t${1}",
+      "} capture (${2:e}) {",
+      "\t${3}",
+      "}"
+    ],
+    "description": "Try-catch block"
+  },
+  "Comment": {
+    "prefix": "//",
+    "body": ["// ${1:comment}"],
+    "description": "Line comment"
+  },
+  "Block Comment": {
+    "prefix": "/*",
+    "body": [
+      "/*",
+      " * ${1:description}",
+      " */"
+    ],
+    "description": "Block comment"
+  }
+}
